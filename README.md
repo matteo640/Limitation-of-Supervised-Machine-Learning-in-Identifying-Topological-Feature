@@ -1,16 +1,14 @@
-# GBZ_GNN
-
-This repository contains code for image generation, classification, and domain adaptation experiments based on GBZ-related matrix-image paired data.
+# Limitation of Supervised Machine Learning in Identifying Topological Feature
 
 ## Structure
 
 - `config.py`: project-level paths
 - `requirements.txt`: Python dependencies
 - `scripts/training/`: training code
-- `scripts/generation/`: generation and inference code
-- `scripts/classification/`: image classification code
-- `scripts/domain_adaptation/`: domain adaptation code
-- `sample/`: example input files
+- `scripts/generation/`: GBZ image generation
+- `scripts/classification/`: GBZ classification 
+- `scripts/domain_adaptation/`: Computation of the Wasserstein distance
+- `sample/`: real-space Hamiltonian
 
 ## Environment
 
@@ -42,37 +40,8 @@ Each folder should contain paired files such as:
 ...
 ```
 
-## Main Scripts
 
-### Train image autoencoder
 
-```bash
-python scripts/training/image_autoencoder.py
-```
-
-### Train matrix-to-latent model
-
-```bash
-python scripts/training/matrix_to_latent.py
-```
-
-### Generate image from a matrix
-
-```bash
-python scripts/generation/matrix_to_image_generation.py
-```
-
-### Train image classifier
-
-```bash
-python scripts/classification/image_classifier.py
-```
-
-### Run domain adaptation experiment
-
-```bash
-python scripts/domain_adaptation/DA_w_disc_sinkhorn_12_3good_test.py
-```
 
 ## Notes
 
